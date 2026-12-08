@@ -15,13 +15,13 @@
   <tr>
     <td width="62%" valign="top">
 
-**iOS & Web Developer** · Astana
+**Cybersecurity student** at Astana IT University (3rd year) · Astana
 
-I build apps that feel calm and native: on iPhone with **SwiftUI** and on the web with **React + TypeScript**.
+I'm into **SOC analysis** and **AI development**. I've watched security events in IBM QRadar and Elastic Stack, hunted through logs with Splunk and built GoPhish simulations during my internships.
 
-Currently, I'm focusing my energy on **[Ritm](https://github.com/Kyjoki/Ritm)**, a personal space for tasks, calendar, habits, workouts and finance, with an AI assistant that helps plan the day. One product, two clients: a native iOS app and a web app.
+Outside security, I build **[Ritm](https://github.com/Kyjoki/Ritm)**, a calm personal space for tasks, calendar, habits, workouts and finance, with an AI assistant. It runs as a native iPhone app and on the web.
 
-<img src="https://skillicons.dev/icons?i=swift,ts,react,nodejs,python,git&theme=dark" height="34" alt="Swift, TypeScript, React, Node.js, Python, Git" />
+<img src="https://skillicons.dev/icons?i=python,linux,elasticsearch,git,swift,ts,react&theme=dark" height="34" alt="Python, Linux, Elasticsearch, Git, Swift, TypeScript, React" />
 
 </td>
     <td width="38%" align="center" valign="middle">
@@ -29,6 +29,27 @@ Currently, I'm focusing my energy on **[Ritm](https://github.com/Kyjoki/Ritm)**,
     </td>
   </tr>
 </table>
+
+</details>
+
+<details open>
+<summary><h3>Achievements 🏆</h3></summary>
+
+| Where | What |
+|---|---|
+| 🥇 **Qostanai AI Industry Hackathon** | Category-winning team (F5) with **Argus Proctoring**: local Windows proctoring with YOLOv8, CLIP and MediaPipe |
+| 🌍 **HackAlem AI** | Built the interface and AI assistant for **Money Graph**, at an event recognized by Guinness World Records for the most participants in an agentic AI hackathon |
+| 🛡️ **Cyberfox · SOC L1 Intern** | Finished Splunk Power User training with a **100%** final score |
+| 📜 **Certifications** | Pearson IT Specialist in Cybersecurity · TryHackMe SOC Level 1 · TryHackMe Pre Security |
+
+</details>
+
+<details open>
+<summary><h3>Featured project 🎵</h3></summary>
+
+<a href="https://github.com/Kyjoki/Ritm">
+  <img src="./assets/ritm-banner.svg" width="100%" alt="Ritm — your day, in rhythm" />
+</a>
 
 </details>
 

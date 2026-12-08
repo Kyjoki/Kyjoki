@@ -1,0 +1,107 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="320" viewBox="0 0 400 320" role="img" aria-label="Animated coder at a laptop">
+  <defs>
+    <linearGradient id="card" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#151033"/>
+      <stop offset="1" stop-color="#0b0a1a"/>
+    </linearGradient>
+    <radialGradient id="halo"><stop offset="0" stop-color="#8b5cf6" stop-opacity=".45"/><stop offset="1" stop-color="#8b5cf6" stop-opacity="0"/></radialGradient>
+    <linearGradient id="lid" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#e4defc"/>
+      <stop offset="1" stop-color="#b9aee8"/>
+    </linearGradient>
+    <radialGradient id="screenGlow" cx=".5" cy="1" r=".8"><stop offset="0" stop-color="#c4b5fd" stop-opacity=".55"/><stop offset="1" stop-color="#c4b5fd" stop-opacity="0"/></radialGradient>
+  </defs>
+  <style>
+    .blink { transform-box: fill-box; transform-origin: center; animation: blink 4s infinite; }
+    @keyframes blink { 0%,92%,100% { transform: scaleY(1); } 95% { transform: scaleY(.1); } }
+    .handL { animation: tapL .5s ease-in-out infinite; }
+    .handR { animation: tapR .5s ease-in-out infinite; }
+    @keyframes tapL { 0%,100% { transform: translateY(0); } 50% { transform: translateY(-4px); } }
+    @keyframes tapR { 0%,100% { transform: translateY(-4px); } 50% { transform: translateY(0); } }
+    .head { transform-box: fill-box; transform-origin: 50% 100%; animation: bob 3s ease-in-out infinite; }
+    @keyframes bob { 0%,100% { transform: rotate(-2deg); } 50% { transform: rotate(2deg); } }
+    .glow { animation: flicker 2.4s ease-in-out infinite; }
+    @keyframes flicker { 0%,100% { opacity: .55; } 50% { opacity: .9; } }
+    .float { opacity: 0; animation: float 4.8s ease-out infinite; }
+    .f2 { animation-delay: 1.2s; } .f3 { animation-delay: 2.4s; } .f4 { animation-delay: 3.6s; }
+    @keyframes float { 0% { opacity: 0; transform: translateY(0); } 15% { opacity: 1; } 100% { opacity: 0; transform: translateY(-110px); } }
+    .steam { stroke-dasharray: 40; animation: steam 2.5s linear infinite; }
+    .st2 { animation-delay: .8s; }
+    @keyframes steam { 0% { stroke-dashoffset: 40; opacity: 0; } 30% { opacity: .7; } 100% { stroke-dashoffset: -40; opacity: 0; } }
+    .leaf { transform-box: fill-box; transform-origin: 50% 100%; animation: sway 4s ease-in-out infinite; }
+    .l2 { animation-delay: -1.5s; }
+    @keyframes sway { 0%,100% { transform: rotate(-6deg); } 50% { transform: rotate(6deg); } }
+    .logo { transform-box: fill-box; transform-origin: center; animation: beat 1.6s ease-in-out infinite; }
+    @keyframes beat { 0%,100% { transform: scale(1); } 15% { transform: scale(1.2); } 30% { transform: scale(1); } }
+    text { font-family: "Cascadia Code", Consolas, Menlo, monospace; font-weight: 700; }
+  </style>
+
+  <rect width="400" height="320" rx="24" fill="url(#card)"/>
+  <circle cx="200" cy="150" r="140" fill="url(#halo)"/>
+
+  <!-- floating code -->
+  <g fill="#c4b5fd">
+    <text class="float" x="118" y="170" font-size="18">&lt;/&gt;</text>
+    <text class="float f2" x="250" y="165" font-size="18" fill="#f0abfc">{ }</text>
+    <text class="float f3" x="160" y="160" font-size="16" fill="#67e8f9">✓</text>
+    <text class="float f4" x="226" y="168" font-size="16">★</text>
+  </g>
+
+  <!-- plant -->
+  <g transform="translate(58 196)">
+    <path class="leaf" d="M18 40 C0 20 4 4 14 0 C20 14 22 26 18 40Z" fill="#34d399"/>
+    <path class="leaf l2" d="M20 40 C32 18 46 14 52 18 C44 30 34 38 20 40Z" fill="#10b981"/>
+    <path class="leaf" d="M19 40 C12 22 22 10 30 8 C30 22 26 32 19 40Z" fill="#6ee7b7"/>
+    <path d="M4 40 H40 L35 56 H9Z" fill="#f472b6"/>
+  </g>
+
+  <!-- body -->
+  <path d="M122 254 C126 214 146 192 200 192 C254 192 274 214 278 254Z" fill="#7c3aed"/>
+  <path d="M184 192 L200 214 L216 192" fill="none" stroke="#a78bfa" stroke-width="4" stroke-linecap="round"/>
+  <!-- arms -->
+  <path d="M146 210 C134 226 136 240 150 246" fill="none" stroke="#6d28d9" stroke-width="18" stroke-linecap="round"/>
+  <path d="M254 210 C266 226 264 240 250 246" fill="none" stroke="#6d28d9" stroke-width="18" stroke-linecap="round"/>
+
+  <!-- head -->
+  <g class="head">
+    <rect x="190" y="168" width="20" height="26" rx="8" fill="#eab896"/>
+    <circle cx="200" cy="92" r="17" fill="#2b1d3a"/>
+    <circle cx="200" cy="140" r="38" fill="#f5cfb3"/>
+    <path d="M162 142 C158 104 178 96 200 96 C226 96 244 108 238 142 C232 122 216 114 200 116 C186 117 172 124 162 142Z" fill="#2b1d3a"/>
+    <path d="M160 140 C156 160 160 176 168 184 L170 140Z" fill="#2b1d3a"/>
+    <path d="M240 140 C244 160 240 176 232 184 L230 140Z" fill="#2b1d3a"/>
+    <!-- headphones -->
+    <path d="M158 138 C158 92 242 92 242 138" fill="none" stroke="#f472b6" stroke-width="6" stroke-linecap="round"/>
+    <rect x="150" y="130" width="14" height="26" rx="7" fill="#ec4899"/>
+    <rect x="236" y="130" width="14" height="26" rx="7" fill="#ec4899"/>
+    <!-- face -->
+    <ellipse class="blink" cx="186" cy="146" rx="3.6" ry="4.6" fill="#2b1d3a"/>
+    <ellipse class="blink" cx="214" cy="146" rx="3.6" ry="4.6" fill="#2b1d3a"/>
+    <circle cx="179" cy="158" r="5" fill="#f9a8d4" opacity=".6"/>
+    <circle cx="221" cy="158" r="5" fill="#f9a8d4" opacity=".6"/>
+    <path d="M193 162 Q200 168 207 162" fill="none" stroke="#9d4b5b" stroke-width="2.4" stroke-linecap="round"/>
+    <ellipse class="glow" cx="200" cy="160" rx="40" ry="26" fill="url(#screenGlow)"/>
+  </g>
+
+  <!-- laptop -->
+  <rect x="132" y="182" width="136" height="70" rx="8" fill="url(#lid)"/>
+  <path class="logo" d="M200 224 C188 214 186 206 192 202 C196 199 200 203 200 206 C200 203 204 199 208 202 C214 206 212 214 200 224Z" fill="#8b5cf6"/>
+  <rect x="114" y="250" width="172" height="7" rx="3.5" fill="#cfc6f3"/>
+
+  <!-- hands -->
+  <ellipse class="handL" cx="146" cy="248" rx="10" ry="7" fill="#f5cfb3"/>
+  <ellipse class="handR" cx="254" cy="248" rx="10" ry="7" fill="#f5cfb3"/>
+
+  <!-- mug -->
+  <g transform="translate(306 218)">
+    <path class="steam" d="M10 -4 C4 -12 16 -18 10 -28" fill="none" stroke="#e9d5ff" stroke-width="2.4" stroke-linecap="round"/>
+    <path class="steam st2" d="M20 -4 C14 -12 26 -18 20 -30" fill="none" stroke="#e9d5ff" stroke-width="2.4" stroke-linecap="round"/>
+    <rect x="0" y="0" width="30" height="36" rx="6" fill="#22d3ee"/>
+    <path d="M30 8 C42 8 42 26 30 26" fill="none" stroke="#22d3ee" stroke-width="5"/>
+  </g>
+
+  <!-- desk -->
+  <rect x="28" y="256" width="344" height="10" rx="5" fill="#2a2350"/>
+  <rect x="60" y="266" width="8" height="34" fill="#2a2350"/>
+  <rect x="332" y="266" width="8" height="34" fill="#2a2350"/>
+</svg>

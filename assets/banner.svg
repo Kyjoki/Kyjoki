@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-label="Kyjoki banner">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b0a1a"/>
+      <stop offset="1" stop-color="#151033"/>
+    </linearGradient>
+    <radialGradient id="blobA"><stop offset="0" stop-color="#8b5cf6" stop-opacity=".55"/><stop offset="1" stop-color="#8b5cf6" stop-opacity="0"/></radialGradient>
+    <radialGradient id="blobB"><stop offset="0" stop-color="#ec4899" stop-opacity=".35"/><stop offset="1" stop-color="#ec4899" stop-opacity="0"/></radialGradient>
+    <radialGradient id="blobC"><stop offset="0" stop-color="#22d3ee" stop-opacity=".25"/><stop offset="1" stop-color="#22d3ee" stop-opacity="0"/></radialGradient>
+    <linearGradient id="title" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#c4b5fd"/>
+      <stop offset=".5" stop-color="#f0abfc"/>
+      <stop offset="1" stop-color="#c4b5fd"/>
+      <animate attributeName="x1" values="0;-1;0" dur="8s" repeatCount="indefinite"/>
+      <animate attributeName="x2" values="1;0;1" dur="8s" repeatCount="indefinite"/>
+    </linearGradient>
+    <linearGradient id="wave" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#a78bfa" stop-opacity="0"/>
+      <stop offset=".5" stop-color="#a78bfa"/>
+      <stop offset="1" stop-color="#f472b6" stop-opacity="0"/>
+    </linearGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#ffffff" stroke-opacity=".04"/>
+    </pattern>
+    <clipPath id="frame"><rect width="1200" height="300" rx="22"/></clipPath>
+  </defs>
+  <style>
+    .blob { transform-box: fill-box; transform-origin: center; }
+    .a { animation: driftA 14s ease-in-out infinite; }
+    .b { animation: driftB 18s ease-in-out infinite; }
+    .c { animation: driftA 22s ease-in-out infinite reverse; }
+    @keyframes driftA { 0%,100% { transform: translate(0,0) scale(1); } 50% { transform: translate(120px,30px) scale(1.15); } }
+    @keyframes driftB { 0%,100% { transform: translate(0,0) scale(1.1); } 50% { transform: translate(-140px,-20px) scale(.9); } }
+    .pulse { stroke-dasharray: 1400; stroke-dashoffset: 1400; animation: draw 4s ease-in-out infinite; }
+    @keyframes draw { 0% { stroke-dashoffset: 1400; } 55% { stroke-dashoffset: 0; } 100% { stroke-dashoffset: -1400; } }
+    .star { animation: twinkle 3s ease-in-out infinite; }
+    .s2 { animation-delay: 1s; } .s3 { animation-delay: 2s; }
+    @keyframes twinkle { 0%,100% { opacity: .15; } 50% { opacity: .9; } }
+    .rise { opacity: 0; animation: rise 1.2s ease-out forwards; }
+    .d2 { animation-delay: .4s; }
+    @keyframes rise { from { opacity: 0; transform: translateY(14px); } to { opacity: 1; transform: translateY(0); } }
+    text { font-family: "Segoe UI", -apple-system, "Helvetica Neue", Arial, sans-serif; }
+  </style>
+  <g clip-path="url(#frame)">
+    <rect width="1200" height="300" fill="url(#bg)"/>
+    <rect width="1200" height="300" fill="url(#grid)"/>
+    <ellipse class="blob a" cx="260" cy="90" rx="320" ry="200" fill="url(#blobA)"/>
+    <ellipse class="blob b" cx="980" cy="220" rx="340" ry="210" fill="url(#blobB)"/>
+    <ellipse class="blob c" cx="640" cy="40" rx="260" ry="160" fill="url(#blobC)"/>
+
+    <g fill="#e9d5ff">
+      <circle class="star" cx="90" cy="50" r="1.6"/>
+      <circle class="star s2" cx="1110" cy="60" r="1.8"/>
+      <circle class="star s3" cx="1040" cy="30" r="1.2"/>
+      <circle class="star s2" cx="180" cy="250" r="1.4"/>
+      <circle class="star" cx="760" cy="270" r="1.3"/>
+      <circle class="star s3" cx="420" cy="30" r="1.5"/>
+    </g>
+
+    <path class="pulse" d="M0 228 H430 l18 -30 l22 58 l24 -92 l26 112 l20 -48 H1200" fill="none" stroke="url(#wave)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+
+    <g class="rise">
+      <text x="600" y="132" text-anchor="middle" font-size="76" font-weight="800" fill="url(#title)" letter-spacing="2">Kyjoki</text>
+    </g>
+    <g class="rise d2">
+      <text x="600" y="178" text-anchor="middle" font-size="22" fill="#c4b5fd" fill-opacity=".85" letter-spacing="4">iOS · WEB · AI  —  BUILDING RITM</text>
+    </g>
+  </g>
+</svg>

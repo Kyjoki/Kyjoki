@@ -1,17 +1,17 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="900" height="380" viewBox="0 0 900 380" role="img" aria-label="Ritm — personal space for tasks, schedule, habits, workouts and an AI assistant">
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#151033"/>
-      <stop offset="1" stop-color="#0b0a1a"/>
+      <stop offset="0" stop-color="#060606"/>
+      <stop offset="1" stop-color="#000000"/>
     </linearGradient>
-    <radialGradient id="glow"><stop offset="0" stop-color="#8b5cf6" stop-opacity=".5"/><stop offset="1" stop-color="#8b5cf6" stop-opacity="0"/></radialGradient>
+    <radialGradient id="glow"><stop offset="0" stop-color="#7b7b7b" stop-opacity=".5"/><stop offset="1" stop-color="#7b7b7b" stop-opacity="0"/></radialGradient>
     <linearGradient id="ring" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#a78bfa"/>
-      <stop offset="1" stop-color="#f472b6"/>
+      <stop offset="0" stop-color="#a5a5a5"/>
+      <stop offset="1" stop-color="#a6a6a6"/>
     </linearGradient>
     <linearGradient id="name" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0" stop-color="#c4b5fd"/>
-      <stop offset="1" stop-color="#f0abfc"/>
+      <stop offset="0" stop-color="#cccccc"/>
+      <stop offset="1" stop-color="#d4d4d4"/>
     </linearGradient>
     <clipPath id="frame"><rect width="900" height="380" rx="24"/></clipPath>
     <clipPath id="screen"><rect x="622" y="44" width="164" height="300" rx="26"/></clipPath>
@@ -36,67 +36,67 @@
   <g clip-path="url(#frame)">
     <rect width="900" height="380" fill="url(#bg)"/>
     <circle cx="704" cy="190" r="220" fill="url(#glow)"/>
-    <path class="pulse" d="M40 330 H200 l12 -20 l14 38 l16 -60 l18 72 l12 -30 H560" fill="none" stroke="#a78bfa" stroke-opacity=".5" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <path class="pulse" d="M40 330 H200 l12 -20 l14 38 l16 -60 l18 72 l12 -30 H560" fill="none" stroke="#a5a5a5" stroke-opacity=".5" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
 
     <!-- text side -->
     <g class="in i1"><text x="56" y="92" font-size="56" font-weight="800" fill="url(#name)">Ritm</text></g>
     <g class="in i2">
-      <text x="56" y="132" font-size="19" fill="#ddd6fe">Personal space for tasks, schedule</text>
-      <text x="56" y="158" font-size="19" fill="#ddd6fe">and an AI assistant that plans your day.</text>
+      <text x="56" y="132" font-size="19" fill="#ebebeb">Personal space for tasks, schedule</text>
+      <text x="56" y="158" font-size="19" fill="#ebebeb">and an AI assistant that plans your day.</text>
     </g>
 
     <g font-size="15" font-weight="600">
       <g class="in i3">
-        <rect x="56" y="186" width="112" height="34" rx="17" fill="#8b5cf6" fill-opacity=".18" stroke="#8b5cf6" stroke-opacity=".6"/>
-        <text x="112" y="208" text-anchor="middle" fill="#e9d5ff">📅 Calendar</text>
-        <rect x="178" y="186" width="92" height="34" rx="17" fill="#8b5cf6" fill-opacity=".18" stroke="#8b5cf6" stroke-opacity=".6"/>
-        <text x="224" y="208" text-anchor="middle" fill="#e9d5ff">✅ Tasks</text>
-        <rect x="280" y="186" width="100" height="34" rx="17" fill="#8b5cf6" fill-opacity=".18" stroke="#8b5cf6" stroke-opacity=".6"/>
-        <text x="330" y="208" text-anchor="middle" fill="#e9d5ff">🌱 Habits</text>
+        <rect x="56" y="186" width="112" height="34" rx="17" fill="#7b7b7b" fill-opacity=".18" stroke="#7b7b7b" stroke-opacity=".6"/>
+        <text x="112" y="208" text-anchor="middle" fill="#eeeeee">📅 Calendar</text>
+        <rect x="178" y="186" width="92" height="34" rx="17" fill="#7b7b7b" fill-opacity=".18" stroke="#7b7b7b" stroke-opacity=".6"/>
+        <text x="224" y="208" text-anchor="middle" fill="#eeeeee">✅ Tasks</text>
+        <rect x="280" y="186" width="100" height="34" rx="17" fill="#7b7b7b" fill-opacity=".18" stroke="#7b7b7b" stroke-opacity=".6"/>
+        <text x="330" y="208" text-anchor="middle" fill="#eeeeee">🌱 Habits</text>
       </g>
       <g class="in i4">
-        <rect x="56" y="230" width="122" height="34" rx="17" fill="#ec4899" fill-opacity=".16" stroke="#ec4899" stroke-opacity=".6"/>
-        <text x="117" y="252" text-anchor="middle" fill="#fbcfe8">🏋️ Workouts</text>
-        <rect x="188" y="230" width="108" height="34" rx="17" fill="#ec4899" fill-opacity=".16" stroke="#ec4899" stroke-opacity=".6"/>
-        <text x="242" y="252" text-anchor="middle" fill="#fbcfe8">💳 Finance</text>
-        <rect x="306" y="230" width="128" height="34" rx="17" fill="#22d3ee" fill-opacity=".14" stroke="#22d3ee" stroke-opacity=".6"/>
-        <text x="370" y="252" text-anchor="middle" fill="#a5f3fc">✨ AI assistant</text>
+        <rect x="56" y="230" width="122" height="34" rx="17" fill="#838383" fill-opacity=".16" stroke="#838383" stroke-opacity=".6"/>
+        <text x="117" y="252" text-anchor="middle" fill="#ededed">🏋️ Workouts</text>
+        <rect x="188" y="230" width="108" height="34" rx="17" fill="#838383" fill-opacity=".16" stroke="#838383" stroke-opacity=".6"/>
+        <text x="242" y="252" text-anchor="middle" fill="#ededed">💳 Finance</text>
+        <rect x="306" y="230" width="128" height="34" rx="17" fill="#a6a6a6" fill-opacity=".14" stroke="#a6a6a6" stroke-opacity=".6"/>
+        <text x="370" y="252" text-anchor="middle" fill="#ebebeb">✨ AI assistant</text>
       </g>
       <g class="in i5">
-        <text x="56" y="296" font-size="14" font-weight="500" fill="#a78bfa" letter-spacing="1.5">SWIFTUI · REACT · TYPESCRIPT · NODE.JS</text>
+        <text x="56" y="296" font-size="14" font-weight="500" fill="#a5a5a5" letter-spacing="1.5">SWIFTUI · REACT · TYPESCRIPT · NODE.JS</text>
       </g>
     </g>
 
     <!-- phone -->
     <g class="phone">
-      <rect x="612" y="34" width="184" height="320" rx="34" fill="#1e1a3a" stroke="#3b3470" stroke-width="2"/>
+      <rect x="612" y="34" width="184" height="320" rx="34" fill="#101010" stroke="#333333" stroke-width="2"/>
       <g clip-path="url(#screen)">
-        <rect x="622" y="44" width="164" height="300" fill="#0f0c22"/>
-        <rect x="676" y="52" width="56" height="16" rx="8" fill="#000"/>
-        <text x="638" y="96" font-size="13" font-weight="700" fill="#f5f3ff">My day</text>
-        <text x="638" y="112" font-size="9" fill="#a78bfa">Tuesday · 5 tasks</text>
+        <rect x="622" y="44" width="164" height="300" fill="#000000"/>
+        <rect x="676" y="52" width="56" height="16" rx="8" fill="#000000"/>
+        <text x="638" y="96" font-size="13" font-weight="700" fill="#ffffff">My day</text>
+        <text x="638" y="112" font-size="9" fill="#a5a5a5">Tuesday · 5 tasks</text>
         <!-- ring -->
-        <circle cx="704" cy="158" r="35" fill="none" stroke="#2a2350" stroke-width="9"/>
+        <circle cx="704" cy="158" r="35" fill="none" stroke="#1d1d1d" stroke-width="9"/>
         <circle class="progress" cx="704" cy="158" r="35" fill="none" stroke="url(#ring)" stroke-width="9" stroke-linecap="round" transform="rotate(-90 704 158)"/>
-        <text x="704" y="163" text-anchor="middle" font-size="14" font-weight="800" fill="#f5f3ff">70%</text>
+        <text x="704" y="163" text-anchor="middle" font-size="14" font-weight="800" fill="#ffffff">70%</text>
         <!-- tasks -->
-        <g font-size="10" fill="#ddd6fe">
-          <rect x="634" y="208" width="140" height="30" rx="9" fill="#1a1635"/>
-          <circle cx="650" cy="223" r="7" fill="none" stroke="#a78bfa" stroke-width="1.6"/>
-          <path class="check" d="M646 223 l3 3 l5 -6" fill="none" stroke="#f472b6" stroke-width="2" stroke-linecap="round"/>
+        <g font-size="10" fill="#ebebeb">
+          <rect x="634" y="208" width="140" height="30" rx="9" fill="#0c0c0c"/>
+          <circle cx="650" cy="223" r="7" fill="none" stroke="#a5a5a5" stroke-width="1.6"/>
+          <path class="check" d="M646 223 l3 3 l5 -6" fill="none" stroke="#a6a6a6" stroke-width="2" stroke-linecap="round"/>
           <text x="664" y="227">Morning run</text>
-          <rect x="634" y="244" width="140" height="30" rx="9" fill="#1a1635"/>
-          <circle cx="650" cy="259" r="7" fill="none" stroke="#a78bfa" stroke-width="1.6"/>
-          <path class="check c2" d="M646 259 l3 3 l5 -6" fill="none" stroke="#f472b6" stroke-width="2" stroke-linecap="round"/>
+          <rect x="634" y="244" width="140" height="30" rx="9" fill="#0c0c0c"/>
+          <circle cx="650" cy="259" r="7" fill="none" stroke="#a5a5a5" stroke-width="1.6"/>
+          <path class="check c2" d="M646 259 l3 3 l5 -6" fill="none" stroke="#a6a6a6" stroke-width="2" stroke-linecap="round"/>
           <text x="664" y="263">Swift lecture</text>
-          <rect x="634" y="280" width="140" height="30" rx="9" fill="#1a1635"/>
-          <circle cx="650" cy="295" r="7" fill="none" stroke="#a78bfa" stroke-width="1.6"/>
-          <path class="check c3" d="M646 295 l3 3 l5 -6" fill="none" stroke="#f472b6" stroke-width="2" stroke-linecap="round"/>
+          <rect x="634" y="280" width="140" height="30" rx="9" fill="#0c0c0c"/>
+          <circle cx="650" cy="295" r="7" fill="none" stroke="#a5a5a5" stroke-width="1.6"/>
+          <path class="check c3" d="M646 295 l3 3 l5 -6" fill="none" stroke="#a6a6a6" stroke-width="2" stroke-linecap="round"/>
           <text x="664" y="299">Plan the week</text>
         </g>
         <!-- tab bar -->
-        <rect x="622" y="318" width="164" height="26" fill="#151033"/>
-        <g fill="#6d5fb3"><circle cx="652" cy="331" r="4"/><circle cx="684" cy="331" r="4" fill="#a78bfa"/><circle cx="716" cy="331" r="4"/><circle cx="748" cy="331" r="4"/></g>
+        <rect x="622" y="318" width="164" height="26" fill="#060606"/>
+        <g fill="#6a6a6a"><circle cx="652" cy="331" r="4"/><circle cx="684" cy="331" r="4" fill="#a5a5a5"/><circle cx="716" cy="331" r="4"/><circle cx="748" cy="331" r="4"/></g>
       </g>
     </g>
   </g>

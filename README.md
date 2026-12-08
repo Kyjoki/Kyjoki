@@ -21,8 +21,6 @@ I build apps that feel calm and native: on iPhone with **SwiftUI** and on the we
 
 Currently, I'm focusing my energy on **[Ritm](https://github.com/Kyjoki/Ritm)**, a personal space for tasks, calendar, habits, workouts and finance, with an AI assistant that helps plan the day. One product, two clients: a native iOS app and a web app.
 
-On the side I explore deep learning and security: **[xai-siem-detector](https://github.com/Kyjoki/xai-siem-detector)** is an explainable intrusion detector for SIEM with SHAP explanations.
-
 <img src="https://skillicons.dev/icons?i=swift,ts,react,nodejs,python,git&theme=dark" height="34" alt="Swift, TypeScript, React, Node.js, Python, Git" />
 
 </td>

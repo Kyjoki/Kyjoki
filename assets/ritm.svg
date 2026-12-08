@@ -29,14 +29,11 @@
     @keyframes tick { 0%,15% { opacity: 0; } 25%,80% { opacity: 1; } 95%,100% { opacity: 0; } }
     .phone { animation: hover 5s ease-in-out infinite; }
     @keyframes hover { 0%,100% { transform: translateY(0); } 50% { transform: translateY(-8px); } }
-    .pulse { stroke-dasharray: 600; stroke-dashoffset: 600; animation: draw 3.5s ease-in-out infinite; }
-    @keyframes draw { 0% { stroke-dashoffset: 600; } 60% { stroke-dashoffset: 0; } 100% { stroke-dashoffset: -600; } }
   </style>
 
   <g clip-path="url(#frame)">
     <rect width="900" height="380" fill="url(#bg)"/>
     <circle cx="704" cy="190" r="220" fill="url(#glow)"/>
-    <path class="pulse" d="M40 330 H200 l12 -20 l14 38 l16 -60 l18 72 l12 -30 H560" fill="none" stroke="#a5a5a5" stroke-opacity=".5" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
 
     <!-- text side -->
     <g class="in i1"><text x="56" y="92" font-size="56" font-weight="800" fill="url(#name)">Ritm</text></g>
